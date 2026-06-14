@@ -3,3 +3,6 @@
 /android/
 cert.*
 key.*
+
+# Web export output (built in CI, deployed to Pages/itch.io)
+release/
